@@ -1,0 +1,13 @@
+digraph {
+	rankdir=LR
+	node [color="#d8dee9" fillcolor="#2e3440" fontcolor="#d8dee9" style=filled]
+	edge [color="#d8dee9"]
+	bgcolor="#2e3440"
+	ale
+	feduzzi
+	alessandro
+	via_falsconi
+	ale -> feduzzi
+	alessandro -> feduzzi
+	feduzzi -> via_falsconi
+}

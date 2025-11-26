@@ -1,0 +1,16 @@
+prova_copia [shape=box, fill=lightblue, outline=lightblue]
+casa [shape=ellipse, fill=#ffff80, outline=#800000, fontcolor=#ffffff]
+prova>ale
+ale>prova
+ale>1
+eee>111
+ale>eee
+111>ale
+prova > prova_copia
+prova_copia > 1
+eee > 1
+ale > 1
+111 > 1
+casa > 1
+
+
